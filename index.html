@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <script>
+  document.addEventListener('contextmenu', function(e) {
+    e.preventDefault();
+    alert("Nice try! No source code for you.");
+    window.location.href = "assets/img/jet.gif"; 
+  });
+  document.onkeydown = function(e) {
+    if (
+      e.keyCode == 123 || 
+      (e.ctrlKey && e.shiftKey && e.keyCode == 'I'.charCodeAt(0)) || 
+      (e.ctrlKey && e.shiftKey && e.keyCode == 'C'.charCodeAt(0)) || 
+      (e.ctrlKey && e.shiftKey && e.keyCode == 'J'.charCodeAt(0)) || 
+      (e.ctrlKey && e.keyCode == 'U'.charCodeAt(0))   
+    ) {
+      alert("Keyboard shortcuts are disabled here!");
+      return false;
+    }
+  };
+  setInterval(function() {
+    debugger;
+  }, 100);
+</script>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    
+    
+    <title>Electronic Portfolio  | IT Technician & Portfolio - Miguel E. Pérez Velázquez</title>
+    
+<link href="images/vid/favicon.png" rel="icon">
+<link href="images/vid/apple-touch-icon.png" rel="apple-touch-icon">
+
+<meta name="description" content="Official portfolio of Miguel E. Pérez Velázquez, M.Sc.IT. Professional IT technician, web developer, and tech enthusiast based in San Juan, Puerto Rico.">
+    <meta name="keywords" content="Electronic Portfolio , Miguel E. Pérez Velázquez, IT Technician, Web Developer, San Juan Puerto Rico, M.Sc.IT, Portfolio">
+    <link rel="canonical" href="https://yourwebsite.com/index.html">
+
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Electronic Portofio  - IT Technician & Portfolio">
+    <meta property="og:description" content="Explore projects, web development, and professional profile of Miguel E. Pérez Velázquez, M.Sc.IT.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/img/profile/br.jpg">
+
+    <!-- Favicons -->
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+    <!-- Main CSS File -->
+    <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+         <img src="assets/img/pf.png" width="35" height="50" alt="MP-Labs Logo">Miguel Electronic Portfolio 
+        <h1 class="sitename"></h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Portfolio</a></li>
+          <li class="dropdown"><a href="#"><span>Media</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="https://youtube.com/shorts/20fcWgSvIyw" target="_blank">Wireless Spectrum</a></li>
+              <li class="dropdown"><a href="#"><span>Automation</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="https://youtube.com/shorts/XybWu7iQXwE" target="_blank">Automatic Pick n Place</a></li>
+                  <li><a href="https://youtube.com/shorts/6RrTuxAJarg" target="_blank">Line Set-up & Run</a></li>
+                  <li><a href="https://youtube.com/shorts/F32DUWdg4nc" target="_blank">PPT Vision and Capping</a></li>
+                  <li><a href="https://youtube.com/shorts/6pKjgYbCfRQ" target="_blank">Lub and Oclusion</a></li>
+                  <li><a href="https://youtube.com/shorts/j5WEDCqSs0s" target="_blank">Pick & Place II</a></li>
+                </ul>             
+              </li>
+              <li><a href="https://youtube.com/shorts/-R_hfS8hReU" target="_blank">9/11 Memorial</a></li>
+              <li><a href="https://youtu.be/yMje7F8f1YM" target="_blank">Loading ammunition</a></li>
+              <li class="dropdown"><a href="#"><span>Astoria Oregon</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="https://youtube.com/shorts/7vGiYEO29lk" target="_blank">Multnomah Falls</a></li>
+                  <li><a href="https://youtube.com/shorts/I-EhVC41WHo" target="_blank">Cannon Beach</a></li>
+                  <li><a href="https://youtube.com/shorts/5vVdjXbi1tM" target="_blank">Goonies House</a></li>                 
+                </ul>
+              <li><a href="https://youtu.be/JaqLISDGooY" target="_blank">Ruger AR-15</a></li>
+            </ul>
+          </li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+
+      <img src="https://i.gifer.com/19MJ.gif" alt="Beach" data-aos="fade-in">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center">
+            <h2>Miguel E. P&eacute;rez Vel&aacute;zquez</h2><p><b>M.Sc.IT</b></p>
+            <p>
+              <script>
+                const now = new Date();
+                const daysOfWeek = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+                const dayName = daysOfWeek[now.getDay()];
+                const months = [
+                  "January", "February", "March", "April", "May", "June",
+                  "July", "August", "September", "October", "November", "December"
+                ];
+                const monthName = months[now.getMonth()];
+                const day = now.getDate();
+                const year = now.getFullYear();
+                document.write(dayName + ", " + monthName + " " + day + ", " + year + ".");
+              </script>
+            </p>
+            <div class="social-links">
+              <a href="https://www.microsoft.com/en-us" target="_blank" aria-label="Windows"><i class="bi bi-windows"></i></a>
+              <a href="https://www.youtube.com/channel/UCa1bye7SGX8qTPaUinjGC_Q" target="_blank" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+              <a href="https://www.instagram.com/?hl=en" target="_blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <span class="subtitle">About</span>
+        <h2>Automation and Process</h2>
+        <p>A compilation of work experience, degrees and hobbies, presented across various comprehensive web pages.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-5">
+          <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="150">
+            <div class="profile-card">
+              <div class="profile-header">
+                <div class="profile-avatar">
+                  <img src="assets/img/cr.png" class="img-fluid" alt="bolt carrier">
+                  <div class="status-indicator"></div>
+                </div>
+                <h3>NRA</h3>
+                <span class="role">Miguel E. P&eacute;rez Vel&aacute;zquez</span>
+                <div class="rating">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <span>5.0</span>
+                </div>
+              </div>
+
+              <div class="profile-stats">
+                <div class="stat-item">
+                  <h4>35</h4>
+                  <p>Projects</p>
+                </div>
+                <div class="stat-item">
+                  <h4>8</h4>
+                  <p>Awards</p>
+                </div>
+                <div class="stat-item">
+                  <h4>5</h4>
+                  <p>Locations</p>
+                </div>
+              </div>
+
+              
+
+              <div class="social-connect">
+                <a href="https://www.microsoft.com/en-us" target="_blank" aria-label="Facebook"><img src="assets/img/fb.png" width="30" height="30" alt="" /></a>
+              <a href="https://www.youtube.com/channel/UCa1bye7SGX8qTPaUinjGC_Q" target="_blank" aria-label="YouTube"> <img src="assets/img/yt.png" width="30" height="30" alt="" /></i></a>
+              <a href="https://www.instagram.com/?hl=en" target="_blank" aria-label="Instagram"><img src="assets/img/in.png" width="30" height="30" alt="" /></a>
+              <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn"><img src="assets/img/li.png" width="30" height="30" alt="" /></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-8" data-aos="fade-left" data-aos-delay="200">
+            <div class="content-wrapper">
+              <div class="bio-section">
+                <span class="section-tag">Industrial Process</span>
+                <h3>Transforming Ideas into Digital Reality</h3>
+                <p>Detail-oriented Technical Professional holding a Master’s degree in Information Systems.</p>
+                <p>Good Manufacturing Practices (cGMP), process inspection, quality control standards, defect analysis & regulatory compliance.</p>
+              </div>
+
+              <div class="details-grid">
+                <div class="detail-item" data-aos="fade-up" data-aos-delay="250">
+                  <img src="assets/img/bb.png" width="30" height="30" alt="" />
+                  <div class="detail-content">
+                    <span>Experience</span>
+                    <strong>8+ Years</strong>
+                  </div>
+                </div>
+
+                <div class="detail-item" data-aos="fade-up" data-aos-delay="300">
+                   <img src="assets/img/dr.png" width="30" height="30" alt="" />
+                  <div class="detail-content">
+                    <span>Degree</span>
+                    <strong>Master</strong>
+                  </div>
+                </div>
+
+                <div class="detail-item" data-aos="fade-up" data-aos-delay="350">
+                   <img src="assets/img/br.png" width="30" height="30" alt="" />
+                  <div class="detail-content">
+                    <span>Based In</span>
+                    <strong>San Juan, Puerto Rico</strong>
+                  </div>
+                </div>
+
+                <div class="detail-item" data-aos="fade-up" data-aos-delay="100">
+                  <img src="assets/img/em.png" width="30" height="30" alt="" />
+                  <div class="detail-content">
+                    <span>Email</span>
+                    <a style="color:aqua;" href="mailto:mepv2015@hotmail.com">mepv2015@hotmail.com</a>
+                  </div>
+                </div>
+
+                <div class="detail-item" data-aos="fade-up" data-aos-delay="150">
+                  <img src="assets/img/ip.png" width="30" height="30" alt="" />
+                  <div class="detail-content">
+                    <span>Mobil</span>
+                    <strong>(939) 220-1491</strong>
+                  </div>
+                </div>
+
+                <div class="detail-item" data-aos="fade-up" data-aos-delay="200">
+                  <img src="assets/img/nra.png" width="30" height="30" alt="" />
+                  <div class="detail-content">
+                    <span>National Rifle Association (NRA)</span>
+                    <a style="color:aqua;" href="assets/img/nra26.jpg"target="_blank">Active Member</a>
+                  </div>
+                </div>
+              </div>
+
+              
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <span class="subtitle">Portfolio</span>
+        <h2>Featured Projects</h2>
+        <p>A collection of professional web pages and media resources.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+          <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+            <div class="service-item">
+              <div class="icon-wrapper">
+                <img src="assets/img/welding.jpg" width="200" height="80" alt="Curriculum Vitae Preview">
+              </div>
+              <h4>Curriculum Vitae</h4>
+              <p>Information on work experience and diplomas obtained.</p>
+              <a href="https://mperez2024.github.io/mcv1/" target="_blank" class="read-more">
+                <span>Explore</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+            <div class="service-item featured">
+              <div class="featured-tag">Type-R</div>
+              <div class="icon-wrapper">
+                 <img src="assets/img/r.jpg" width="200" height="80" alt="Honda Fest Preview">
+              </div>
+              <h4>Honda Fest 2025</h4>
+              <p>Hobby and personal entertainment events.</p>
+              <a href="https://mperez2024.github.io/typer/" target="_blank" class="read-more">
+                <span>Explore</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="300">
+            <div class="service-item">
+              <div class="icon-wrapper">
+                <img src="assets/img/ammo.jpg" width="200" height="80" alt="Guns Project Preview">
+              </div>
+              <h4>"Locked and Loaded"</h4>
+              <p>Information and practice regarding the use of firearms.</p>
+              <a href="https://mperez2024.github.io/lnl/" target="_blank" class="read-more">
+                <span>Explore</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="400">
+            <div class="service-item">
+              <div class="">
+                <img src="assets/img/sw.jpg" width="200" height="100" alt="Smith & Wesson Video Preview">
+              </div>
+              <h4>.44 Magnum</h4>
+              <p>High-caliber training in a controlled environment.</p>
+              <a href="assets/img/sw.mp4" target="_blank" class="read-more">
+                <span>Explore</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Services Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <span class="subtitle">Contact</span>
+        <h2>Get in Touch</h2>
+        <p>Reach out for professional inquiries, projects, or collaborations.</p>
+      </div>
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4">
+            <div class="info-item">
+              <div class="icon-wrapper">
+                <img src="assets/img/br.png" width="30" height="30" alt="" />
+              </div>
+              <div>
+                <h3>Address</h3>
+                <p>Urbanizaci&oacute;n Hyde Park<br>
+                  Ave. Las Marias, San Juan PR. 00926</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="icon-wrapper">
+                <img src="assets/img/ip.png" width="30" height="30" alt="" />
+              </div>
+              <div>
+                <h3>Mobil</h3>
+                <p>(939) 220-1491</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="icon-wrapper">
+                <img src="assets/img/em.png" width="30" height="30" alt="" />
+              </div>
+              <div>
+                <h3>Email</h3>
+                <p><a style="color:aqua;" href="mailto:mepv2015@hotmail.com">mepv2015@hotmail.com</a></p>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="col-lg-8">
+            <div class="row gy-4">
+              <iframe title="Google Maps Location" src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d693.4367205868757!2d-66.06006209508857!3d18.406814921956776!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1ses-419!2spr!4v1789149920753!5m2!1ses-419!2spr" width="100%" height="410" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-5 col-md-12 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">Second Amendment</span>
+          </a>
+          <p><i>"A well regulated Militia, being necessary to the security of a free State, the right of the people to keep and bear Arms, shall not be infringed."</i></p>
+          <div class="social-links d-flex mt-4">
+            <a href="https://www.microsoft.com/en-us" target="_blank" aria-label="Windows"><img src="assets/img/fb.png" width="20" height="20" alt="" /></a>
+              <a href="https://www.youtube.com/channel/UCa1bye7SGX8qTPaUinjGC_Q" target="_blank" aria-label="YouTube"><img src="assets/img/yt.png" width="20" height="20" alt="" /></i></a>
+              <a href="https://www.instagram.com/?hl=en" target="_blank" aria-label="Instagram"><img src="assets/img/in.png" width="20" height="20" alt="" /></a>
+              <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn"><img src="assets/img/li.png" width="20" height="20" alt="" /></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Top Gun</h4>
+          <ul>
+            <li><a href="https://youtube.com/shorts/em_clGaCdtI" target="_blank">Jet Fighter Hangar</a></li>
+            <li><a href="https://www.springfield-armory.com/" target="_blank">Springfield Armory</a></li>
+            <li><a href="https://wilsoncombat.com/" target="_blank">Wilson Combat</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="https://media.gettyimages.com/id/2294297222/video/cybersecurity-hacking-screen-displaying-computer-code-and-digital-html-data-representing.mp4?s=mp4-640x640-gi&k=20&c=CcuCVJQlvKgvglWTIXhCbHvoc_7BDTSCiYtFiWr7aUM=" target="_blank">Web Design</a></li>
+            <li><a href="https://media.gettyimages.com/id/2232149430/video/website-online-strategy-kinetic-typography.mp4?s=mp4-640x640-gi&k=20&c=CkqCExf6KErXdMtkJ7pOjsKE03vHV_hU5RlSX6gsvAA=" target="_blank">Web Development</a></li>
+            <li><a href="https://media.gettyimages.com/id/2231041453/video/male-and-female-warehouse-workers-doing-shipping-process.mp4?s=mp4-640x640-gi&k=20&c=U8U5qIZsgWFXRNDGiP2s1I0WA8KmsGHn804vQcvpRCg=" target="_blank">Product Management</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
+          <h4>Contact</h4>
+          <p>Urbanizaci&oacute;n Hyde Park<br>
+              Ave. Las Marias, San Juan PR. 00926</p>
+          <p class="mt-4"><strong>Phone:</strong> <span>(939) 220-1491</span></p>
+          <p><strong>Email:</strong> <span><a style="color:aqua;" href="mailto:mepv2015@hotmail.com">mepv2015@hotmail.com</a></span></p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>Copyright &copy; <span id="year"></span>. <strong>Miguel Electronic Portfolio</strong> | All Rights Reserved</p>
+      <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+      </script>
+      <div class="credits">
+        Designed by: <a style="color:aqua;" href="https://mperez2024.github.io/web2logic/" target="_blank">Web<sup>2</sup>Logic</a> <img src="assets/img/flag.gif"width="20" height="12" alt="" />
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll to top"><i class="bi bi-arrow-up-short"></i></a>
+  <!-- Preloader -->
+  <div id="preloader"></div>
+  
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
